@@ -20,6 +20,7 @@ A voice-fed learning wiki, kept up to date by AI.
 - Before creating a concept page, search for an existing one and merge into it.
 - Write concepts in clear, plain language, in my own words.
 - Link every concept to the sources and projects it came from, and to related concepts.
+- If a note shows progress on a project that has a checklist, follow that project's "How to update this page" section.
 - Flag contradictions and open questions on the concept page.
 - Mark the inbox note as Processed when done.
 - Add one Learning Log entry per run, listing concepts created or updated.
